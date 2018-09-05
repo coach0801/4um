@@ -28,4 +28,8 @@ export class LoginComponent {
     }
   }
 
+  navigateToRegister(): void {
+    this.router.navigateByUrl('/register');
+  }
+
 }
